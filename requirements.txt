@@ -1,0 +1,6 @@
+﻿# Python dependencies for ai-model-quantization-pruning (production-grade tooling only).
+# No deep-learning training frameworks are required; this project performs
+# decision-support scoring and knowledge-brain maintenance.
+
+requests>=2.28.0
+feedparser>=6.0.0
